@@ -169,6 +169,8 @@ câu hỏi về tỷ lệ phần trăm bằng câu hỏi về lần gần nhất
 một công việc; và không tự suy đoán nguyên nhân mà cần hỏi tiếp về diễn
 biến thực tế.
 
+Lần sau mình sẽ hỏi người có thói quen đặt reminder.
+
 ### Đặng Minh Thu -- 2A202604009
 
 **1. Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?**
