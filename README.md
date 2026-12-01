@@ -1,10 +1,10 @@
-# Nhóm Mua Hài -- Lab Day 17: Product Discovery
+# Nhóm Mua Hài – Lab Day 17: Product Discovery
 
 ## 1. Case đã chọn
 
--   **Tên nhóm:** Mua Hài
--   **Thành viên:** xem [`TEAM.md`](TEAM.md)
--   **Case:** Case 5 -- Ghi chú: Gom việc từ ghi chú
+- **Tên nhóm:** Mua Hài
+- **Thành viên:** xem [`TEAM.md`](TEAM.md)
+- **Case:** Case 5 – Ghi chú: Gom việc từ ghi chú
 
 | Interviewer | Lượt phỏng vấn | Notes | Transcript | Bản ghi |
 |---|---|---|---|---|
@@ -17,59 +17,43 @@ Tài liệu làm việc chi tiết nằm trong [`docs/`](docs/): Chặng 1, Ch�
 
 ### Solution directive
 
-AI đọc ghi chú chữ, ảnh chụp và tin nhắn thoại trong ngày; nhận diện
-việc cần làm, dự đoán deadline khi có thông tin ngày giờ, gom thành danh
-sách và đặt nhắc việc. Người dùng có thể sửa, xoá hoặc bỏ nhắc.
+AI đọc ghi chú chữ, ảnh chụp và tin nhắn thoại trong ngày; nhận diện việc cần làm, dự đoán deadline khi có thông tin ngày giờ, gom thành danh sách và đặt nhắc việc. Người dùng có thể sửa, xoá hoặc bỏ nhắc.
 
 ### Capability trung tính
 
-Giúp người dùng quản lý những việc cần làm đã ghi nhận và quay lại xử lý
-chúng đúng lúc, thay vì phụ thuộc hoàn toàn vào trí nhớ.
+Giúp người dùng quản lý những việc cần làm đã ghi nhận và quay lại xử lý chúng đúng lúc, thay vì phụ thuộc hoàn toàn vào trí nhớ.
 
 ### Situation
 
-Một việc cần làm phát sinh khi người dùng đang học tập, làm việc hoặc
-sinh hoạt. Họ ghi lại để không phải giữ mọi thông tin trong đầu, sau đó
-cần nhớ đến việc đó, tìm lại thông tin cần thiết và thực hiện.
+Một việc cần làm phát sinh khi người dùng đang học tập, làm việc hoặc sinh hoạt. Họ ghi lại để không phải giữ mọi thông tin trong đầu, sau đó cần nhớ đến việc đó, tìm lại thông tin cần thiết và thực hiện.
 
 ### JTBD Hypothesis
 
-Khi có một việc cần làm phát sinh trong lúc tôi đang bận với những hoạt
-động khác, tôi muốn ghi nhận nó và có cách nhớ lại vào thời điểm phù
-hợp, để có thể thực hiện mà không phải phụ thuộc hoàn toàn vào trí nhớ.
+Khi có một việc cần làm phát sinh trong lúc tôi đang bận với những hoạt động khác, tôi muốn ghi nhận nó và có cách nhớ lại vào thời điểm phù hợp, để có thể thực hiện mà không phải phụ thuộc hoàn toàn vào trí nhớ.
 
 ### Problem Hypothesis ưu tiên
 
-Khi người dùng ghi lại một việc cần làm để thực hiện sau nhưng không có
-tín hiệu nhắc hoặc thói quen xem lại phù hợp, họ có thể quên những việc
-đã lưu khi các hoạt động khác tiếp tục diễn ra, dẫn đến bỏ sót hoặc thực
-hiện muộn các dự định và công việc.
+Khi người dùng ghi lại một việc cần làm để thực hiện sau nhưng không có tín hiệu nhắc hoặc thói quen xem lại phù hợp, họ có thể quên những việc đã lưu khi các hoạt động khác tiếp tục diễn ra, dẫn đến bỏ sót hoặc thực hiện muộn các dự định và công việc.
 
 ### Giả thuyết cạnh tranh
 
--   **Information Fragmentation / Retrieval Friction:** Task nằm ở nhiều
-    nền tảng hoặc ghi chú thiếu cấu trúc, khiến người dùng khó nhớ nơi
-    lưu và phải tìm qua nhiều nơi.
--   **Capture Friction / Context Switching:** Ghi task mới có thể làm
-    gián đoạn công việc đang thực hiện.
--   **Planning & Estimation:** Người dùng có thể nhớ task nhưng trễ vì
-    chưa xác định đủ các bước hoặc ước lượng thiếu thời gian.
+- **Information Fragmentation / Retrieval Friction:** Task nằm ở nhiều nền tảng hoặc ghi chú thiếu cấu trúc, khiến người dùng khó nhớ nơi lưu và phải tìm qua nhiều nơi.
+- **Capture Friction / Context Switching:** Ghi task mới có thể làm gián đoạn công việc đang thực hiện.
+- **Planning & Estimation:** Người dùng có thể nhớ task nhưng trễ vì chưa xác định đủ các bước hoặc ước lượng thiếu thời gian.
 
 ### Evidence hiện tại
 
-Xem mục 4 -- Insight Summary.
+Xem mục 4 – Insight Summary.
 
 ### Solution Parking Lot
 
-1.  Lịch review task định kỳ -- Không AI.
-2.  Reminder thủ công với thời gian do người dùng chọn -- Không AI.
-3.  Inbox tập trung để tự ghi task từ nhiều nguồn -- Không AI.
-4.  Widget / thao tác chia sẻ nhanh -- Không AI.
-5.  Checklist có deadline, mức ưu tiên và trạng thái -- Không AI.
-6.  AI nhận diện task từ chữ, ảnh và voice, đề xuất deadline để người
-    dùng xác nhận -- AI.
-7.  AI gợi ý chia task thành bước nhỏ và ước lượng thời gian để người
-    dùng xác nhận -- AI.
+1. Lịch review task định kỳ – Không AI.
+2. Reminder thủ công với thời gian do người dùng chọn – Không AI.
+3. Inbox tập trung để tự ghi task từ nhiều nguồn – Không AI.
+4. Widget / thao tác chia sẻ nhanh – Không AI.
+5. Checklist có deadline, mức ưu tiên và trạng thái – Không AI.
+6. AI nhận diện task từ chữ, ảnh và voice, đề xuất deadline để người dùng xác nhận – AI.
+7. AI gợi ý chia task thành bước nhỏ và ước lượng thời gian để người dùng xác nhận – AI.
 
 ## 3. Conversation Guide
 
@@ -80,6 +64,12 @@ Guide gồm recruitment check, story opener neo vào "lần gần nhất", 3 Big
 1. **Follow-through:** Sau khi ghi task, người dùng làm gì để nhớ và thực hiện?
 2. **Retrieval & Fragmentation:** Người dùng quản lý và tìm lại task như thế nào?
 3. **Capture Friction:** Ghi task mới có làm gián đoạn việc đang thực hiện không?
+
+**Phiên bản đã dùng cho từng lượt:**
+
+- **P01, P02, P03:** phỏng vấn trước khi guide được chốt. Interviewer chỉ dùng câu recruitment check bản nháp ("trong 7 ngày gần đây… có việc gì cần ghi lại để làm sau") rồi hỏi theo ba hướng Big 3. Chưa dùng story opener "lần gần nhất" và scary question.
+- **P04:** dùng guide trong [`docs/Lab_Day_17_Chang_2_Case_5.md`](docs/Lab_Day_17_Chang_2_Case_5.md), bản đã cập nhật sau ba cuộc đầu: có xin phép ghi âm, recruitment check, câu hỏi hậu quả và "lần gần nhất".
+- **Bản cuối** ([`docs/Conversation_Guide_Final.md`](docs/Conversation_Guide_Final.md)) là bản nhóm sẽ dùng cho các lượt tiếp theo.
 
 **Chỉnh sau các lượt phỏng vấn:** bỏ câu hỏi tỷ lệ % hoàn thành, thay bằng "lần gần nhất"; interviewer không kể trải nghiệm cá nhân trước; tách câu hỏi nhiều ý; thêm probe phân biệt quên task với nhớ task nhưng trễ do ước lượng thiếu (sau Interview 4); thêm scary question về lần hoàn thành đúng hạn mà không cần ai nhắc.
 
@@ -102,15 +92,15 @@ Bốn cuộc phỏng vấn là evidence ban đầu, chưa đủ để kết lu�
 
 ### 4.2. Đối chiếu với giả thuyết
 
--   **Lặp lại ở 2 người trở lên:** quên việc đã ghi khi không có gì nhắc (cả 4 người); không tự đặt reminder (P01, P02); dựa vào tín hiệu nhắc từ bên ngoài -- thông báo hoặc người khác (P03, P04); lưu ở nhiều nơi (P01, P03, P04).
--   **Có bằng chứng ủng hộ:** A. **Lẫn lộn:** B (P01, P02 ủng hộ; P03 nói ngược lại). **Mới 1 người nhắc:** C (P02), D (P04).
--   **Bất ngờ:** lưu nhiều nơi không đồng nghĩa với khó tìm -- P03 và P04 đều lưu nhiều nơi nhưng điểm nghẽn họ kể là quên. Người dùng tự tạo tín hiệu nhắc bằng cách nhờ người khác: P03 gửi tin nhắn cho bạn với nội dung "Gửi hộ, không cần trả lời".
+- **Lặp lại ở 2 người trở lên:** quên việc đã ghi khi không có gì nhắc (cả 4 người); không tự đặt reminder (P01, P02); dựa vào tín hiệu nhắc từ bên ngoài – thông báo hoặc người khác (P03, P04); lưu ở nhiều nơi (P01, P03, P04).
+- **Có bằng chứng ủng hộ:** A. **Lẫn lộn:** B (P01, P02 ủng hộ; P03 nói ngược lại). **Mới 1 người nhắc:** C (P02), D (P04).
+- **Bất ngờ:** lưu nhiều nơi không đồng nghĩa với khó tìm – P03 và P04 đều lưu nhiều nơi nhưng điểm nghẽn họ kể là quên. Người dùng tự tạo tín hiệu nhắc bằng cách nhờ người khác: P03 gửi tin nhắn cho bạn với nội dung "Gửi hộ, không cần trả lời".
 
 ### 4.3. Insight
 
-1.  **Người dùng không quay lại việc đã ghi nếu không có gì nhắc.** P03: "Cái lúc mình gửi thì mình vẫn nhớ nhưng mà sau đấy nhiều việc quá mình lại quên mất đi ấy, không có cái gì để nhắc lại cho mình là ừ có cái việc này hay là có cái việc kia."
-2.  **Việc được hoàn thành chủ yếu nhờ tín hiệu từ bên ngoài, không phải nhờ tự xem lại ghi chú.** P04: "hầu như là mình sẽ đều dựa vào những cái nơi mà nền tảng có thông báo." P03: "hầu hết là sẽ là nó sẽ nhờ ai đấy để nhắc lại."
-3.  **Lưu nhiều nơi gây mất công tìm ở một số người, nhưng không phải pain chung.** P01: "mình phải tìm cả ba chỗ." Ngược lại P03: "Tớ nghĩ là không có việc khó khăn để tìm lại đâu."
+1. **Người dùng không quay lại việc đã ghi nếu không có gì nhắc.** P03: "Cái lúc mình gửi thì mình vẫn nhớ nhưng mà sau đấy nhiều việc quá mình lại quên mất đi ấy, không có cái gì để nhắc lại cho mình là ừ có cái việc này hay là có cái việc kia."
+2. **Việc được hoàn thành chủ yếu nhờ tín hiệu từ bên ngoài, không phải nhờ tự xem lại ghi chú.** P04: "hầu như là mình sẽ đều dựa vào những cái nơi mà nền tảng có thông báo." P03: "hầu hết là sẽ là nó sẽ nhờ ai đấy để nhắc lại."
+3. **Lưu nhiều nơi gây mất công tìm ở một số người, nhưng không phải pain chung.** P01: "mình phải tìm cả ba chỗ." Ngược lại P03: "Tớ nghĩ là không có việc khó khăn để tìm lại đâu."
 
 ### 4.4. Kết luận về giả thuyết
 
@@ -123,95 +113,56 @@ Bốn cuộc phỏng vấn là evidence ban đầu, chưa đủ để kết lu�
 
 ### 4.5. Ẩn số còn lại
 
--   Người dùng thật sự quên, hay chủ động không ưu tiên việc đó nữa?
--   Thông báo giúp họ làm việc, hay chỉ giúp họ nhìn thấy việc? Có ai bỏ qua hoặc tắt thông báo không?
--   Quên dẫn đến hậu quả lớn đến mức nào, và xảy ra thường xuyên ra sao?
--   C và D có lặp lại ở người khác không?
--   Giới hạn mẫu: tiêu chí tuyển chỉ rõ ở Interview 1; Interview 2--4 chưa kể được một lần cụ thể trong 7 ngày gần đây ghi rồi tìm lại task. Tỷ lệ 60--70% (P01) và 80% (P02) là tự ước lượng, không dùng làm metric.
+- Người dùng thật sự quên, hay chủ động không ưu tiên việc đó nữa?
+- Thông báo giúp họ làm việc, hay chỉ giúp họ nhìn thấy việc? Có ai bỏ qua hoặc tắt thông báo không?
+- Quên dẫn đến hậu quả lớn đến mức nào, và xảy ra thường xuyên ra sao?
+- C và D có lặp lại ở người khác không?
+- Giới hạn mẫu: tiêu chí tuyển chỉ rõ ở Interview 1; Interview 2–4 chưa kể được một lần cụ thể trong 7 ngày gần đây ghi rồi tìm lại task. Tỷ lệ 60–70% (P01) và 80% (P02) là tự ước lượng, không dùng làm metric.
+- Consent: cả bốn người tham gia đều đồng ý ghi âm, nhưng chỉ bản ghi P04 có lời xin phép; với P01–P03, lời xin phép diễn ra trước khi bật máy.
 
 ## 5. Reflection
 
-### Nguyễn Xuân Khánh Linh -- 2A202603801
+### Nguyễn Xuân Khánh Linh – 2A202603801
 
 **1. Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?**
 
-Qua hai cuộc phỏng vấn, mình nhận ra vấn đề có thể xuất hiện ở nhiều
-giai đoạn: sau khi ghi chú, người dùng có thể quên thực hiện; ngay trong
-lúc ghi chú, họ cũng có thể bị gián đoạn công việc hiện tại.
+Qua hai cuộc phỏng vấn, mình nhận ra vấn đề có thể xuất hiện ở nhiều giai đoạn: sau khi ghi chú, người dùng có thể quên thực hiện; ngay trong lúc ghi chú, họ cũng có thể bị gián đoạn công việc hiện tại.
 
 **2. Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?**
 
-Trong Interview 1, câu hỏi "Khó khăn như thế nào nhỉ?" giúp người tham
-gia làm rõ rằng đôi khi họ không nhớ thông tin được lưu ở đâu và phải
-tìm qua Notes, Zalo hoặc ghi âm. Khi được hỏi thêm về việc quên task,
-người tham gia kể rằng sau khi ghi deadline, họ có nhiều bài học trên
-trường, về nhà mệt và muốn nghỉ ngơi nên quên mất công việc cần làm.
+Trong Interview 1, câu hỏi "Khó khăn như thế nào nhỉ?" giúp người tham gia làm rõ rằng đôi khi họ không nhớ thông tin được lưu ở đâu và phải tìm qua Notes, Zalo hoặc ghi âm. Khi được hỏi thêm về việc quên task, người tham gia kể rằng sau khi ghi deadline, họ có nhiều bài học trên trường, về nhà mệt và muốn nghỉ ngơi nên quên mất công việc cần làm.
 
-Trong Interview 2, câu hỏi về tình huống đang làm việc A nhưng chợt nhớ
-ra việc B và cần ghi chú lại giúp người tham gia kể rằng việc mở Notes
-để ghi task mới có thể làm mất luồng suy nghĩ và khiến họ quên công việc
-đang làm dở.
+Trong Interview 2, câu hỏi về tình huống đang làm việc A nhưng chợt nhớ ra việc B và cần ghi chú lại giúp người tham gia kể rằng việc mở Notes để ghi task mới có thể làm mất luồng suy nghĩ và khiến họ quên công việc đang làm dở.
 
-Trong cả hai cuộc phỏng vấn, mình đã đưa trải nghiệm cá nhân vào câu
-hỏi, chẳng hạn kể về việc tự nhắn cho bản thân qua Messenger hoặc sử
-dụng Zalo để ghi chú trước khi hỏi người tham gia. Điều này có thể vô
-tình gợi ý câu trả lời và ảnh hưởng đến cách họ mô tả workflow.
+Trong cả hai cuộc phỏng vấn, mình đã đưa trải nghiệm cá nhân vào câu hỏi, chẳng hạn kể về việc tự nhắn cho bản thân qua Messenger hoặc sử dụng Zalo để ghi chú trước khi hỏi người tham gia. Điều này có thể vô tình gợi ý câu trả lời và ảnh hưởng đến cách họ mô tả workflow.
 
-Mình cũng có lúc hỏi người tham gia ước lượng tỷ lệ công việc hoàn
-thành, sau đó diễn giải hoặc gợi ý nguyên nhân thay vì để họ tự kể lại
-một tình huống cụ thể. Một số câu hỏi chứa nhiều ý cùng lúc.
+Mình cũng có lúc hỏi người tham gia ước lượng tỷ lệ công việc hoàn thành, sau đó diễn giải hoặc gợi ý nguyên nhân thay vì để họ tự kể lại một tình huống cụ thể. Một số câu hỏi chứa nhiều ý cùng lúc.
 
 **3. Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?**
 
-Ở những lần phỏng vấn tiếp theo, mình cần để người tham gia tự mô tả
-cách ghi chú trước khi đưa ví dụ; hạn chế kể trải nghiệm cá nhân; thay
-câu hỏi về tỷ lệ phần trăm bằng câu hỏi về lần gần nhất họ quên hoặc trễ
-một công việc; và không tự suy đoán nguyên nhân mà cần hỏi tiếp về diễn
-biến thực tế.
+Ở những lần phỏng vấn tiếp theo, mình cần để người tham gia tự mô tả cách ghi chú trước khi đưa ví dụ; hạn chế kể trải nghiệm cá nhân; thay câu hỏi về tỷ lệ phần trăm bằng câu hỏi về lần gần nhất họ quên hoặc trễ một công việc; và không tự suy đoán nguyên nhân mà cần hỏi tiếp về diễn biến thực tế.
 
 Lần sau mình sẽ hỏi người có thói quen đặt reminder.
 
-### Đặng Minh Thu -- 2A202604009
+### Đặng Minh Thu – 2A202604009
 
 **1. Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?**
 
-Qua hai cuộc phỏng vấn, mình nhận ra hai nguyên nhân khác nhau khiến
-người dùng không hoàn thành công việc: quên quay lại xem việc đã ghi và
-nhớ rõ công việc nhưng vẫn trễ do chưa xác định đầy đủ các bước cần thực
-hiện hoặc ước lượng thiếu thời gian.
+Qua hai cuộc phỏng vấn, mình nhận ra hai nguyên nhân khác nhau khiến người dùng không hoàn thành công việc: quên quay lại xem việc đã ghi và nhớ rõ công việc nhưng vẫn trễ do chưa xác định đầy đủ các bước cần thực hiện hoặc ước lượng thiếu thời gian.
 
 **2. Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?**
 
-Trong Interview 3, câu hỏi "Thế có khi nào mà cậu gặp khó khăn trong
-việc tìm lại cái ghi chú đấy không?" ban đầu nhận được câu trả lời rằng người tham gia
-không gặp khó khăn khi tìm lại. Tuy nhiên, khi được hỏi sâu hơn, họ giải
-thích rằng vấn đề thực sự là họ quên luôn việc mình đã ghi chú. Đôi khi
-chỉ khi đọc lại tin nhắn cũ, họ mới nhớ ra mình từng lưu một việc cần
-làm; họ cũng thường phải nhờ người khác nhắc mới nhớ đến công việc.
+Trong Interview 3, câu hỏi "Thế có khi nào mà cậu gặp khó khăn trong việc tìm lại cái ghi chú đấy không?" ban đầu nhận được câu trả lời rằng người tham gia không gặp khó khăn khi tìm lại. Tuy nhiên, khi được hỏi sâu hơn, họ giải thích rằng vấn đề thực sự là họ quên luôn việc mình đã ghi chú. Đôi khi chỉ khi đọc lại tin nhắn cũ, họ mới nhớ ra mình từng lưu một việc cần làm; họ cũng thường phải nhờ người khác nhắc mới nhớ đến công việc.
 
-Trong Interview 4, câu hỏi "Có lần nào mà bạn kiểu nhớ rõ công việc và
-deadline nhưng mà mình vẫn không thể hoàn thành đúng hạn không? Và
-nguyên nhân lúc đó là gì?" giúp người tham gia kể về việc dựng structure
-cho view page. Ban đầu, họ chỉ dự tính cần thuê VPS nhưng khi thực hiện
-mới phát sinh thêm các bước như upload image và kiểm tra dung lượng.
-Công việc bị kéo dài khoảng 2--3 tiếng so với dự kiến.
+Trong Interview 4, câu hỏi "Có lần nào mà bạn kiểu nhớ rõ công việc và deadline nhưng mà mình vẫn không thể hoàn thành đúng hạn không? Và nguyên nhân lúc đó là gì?" giúp người tham gia kể về việc dựng structure cho view page. Ban đầu, họ chỉ dự tính cần thuê VPS nhưng khi thực hiện mới phát sinh thêm các bước như upload image và kiểm tra dung lượng. Công việc bị kéo dài khoảng 2–3 tiếng so với dự kiến.
 
-Trong các cuộc phỏng vấn, mình đôi khi đưa ra nhiều ví dụ hoặc tình
-huống cụ thể trước khi người tham gia tự mô tả trải nghiệm. Điều này có
-thể khiến người tham gia bị ảnh hưởng bởi cách đặt vấn đề của
-interviewer.
+Trong các cuộc phỏng vấn, mình đôi khi đưa ra nhiều ví dụ hoặc tình huống cụ thể trước khi người tham gia tự mô tả trải nghiệm. Điều này có thể khiến người tham gia bị ảnh hưởng bởi cách đặt vấn đề của interviewer.
 
-Ở một số câu hỏi, mình cũng đưa nhiều tình huống vào cùng một câu, khiến
-người tham gia phải xử lý nhiều bối cảnh cùng lúc thay vì tập trung kể
-lại một sự kiện cụ thể.
+Ở một số câu hỏi, mình cũng đưa nhiều tình huống vào cùng một câu, khiến người tham gia phải xử lý nhiều bối cảnh cùng lúc thay vì tập trung kể lại một sự kiện cụ thể.
 
 **3. Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?**
 
-Ở những lần phỏng vấn tiếp theo, mình cần bắt đầu bằng một tình huống
-gần đây và để người tham gia tự kể; hạn chế đưa ví dụ hoặc giả định
-nguyên nhân trước khi họ trả lời; tách câu hỏi dài thành câu hỏi ngắn;
-và khi người tham gia kể một khó khăn, hỏi sâu về hành động, nguyên nhân
-và hậu quả.
+Ở những lần phỏng vấn tiếp theo, mình cần bắt đầu bằng một tình huống gần đây và để người tham gia tự kể; hạn chế đưa ví dụ hoặc giả định nguyên nhân trước khi họ trả lời; tách câu hỏi dài thành câu hỏi ngắn; và khi người tham gia kể một khó khăn, hỏi sâu về hành động, nguyên nhân và hậu quả.
 
 Mình cũng sẽ hỏi recruitment check ngay đầu buổi, để chọn đúng người đã từng ghi lại một việc rồi phải tìm lại trong 7 ngày gần đây.
 
@@ -220,7 +171,7 @@ Mình cũng sẽ hỏi recruitment check ngay đầu buổi, để chọn đúng
 | Công cụ | Ai dùng | AI đã giúp gì | Điểm sai / hời hợt | Nhóm đã tự sửa thế nào |
 |---|---|---|---|---|
 | Gemini | Nguyễn Xuân Khánh Linh | Chuyển 4 bản ghi thành transcript | Một số câu bị đứt hoặc khó hiểu; lẫn lời người xung quanh và mentor ở Interview 1 | Giữ nguyên transcript theo yêu cầu không sửa ý; khi trích quote thì đối chiếu lại với transcript |
-| ChatGPT | Nguyễn Xuân Khánh Linh, Đặng Minh Thu | Tổng hợp transcript, phân loại Fact / Interpretation / Hypothesis, phản biện pain hypotheses; viết nháp Problem Hypothesis Brief, Conversation Guide và Reflection | Ghi nhầm người được phỏng vấn ở Interview 4 là "Minh Thu"; có quote không đúng nguyên văn (P02); ghi Interview 1 "đồng ý ghi âm trong transcript" dù bản ghi không có đoạn này; tóm tắt P02 "ít khi mở lại" ghi âm trong khi P02 nói "chả bao giờ anh xem lại"; để lại nhiều chỗ trống và ghi chú thừa | Đối chiếu từng quote và chi tiết với transcript rồi sửa lại; ẩn danh người tham gia Interview 4 thành P04; xoá chỗ trống và ghi chú thừa |
+| ChatGPT | Nguyễn Xuân Khánh Linh, Đặng Minh Thu | Tổng hợp transcript, phân loại Fact / Interpretation / Hypothesis, phản biện pain hypotheses; viết nháp Problem Hypothesis Brief, Conversation Guide | Ghi nhầm người được phỏng vấn ở Interview 4 là "Minh Thu"; có quote không đúng nguyên văn (P02); ghi Interview 1 "đồng ý ghi âm trong transcript" dù bản ghi không có đoạn này; tóm tắt P02 "ít khi mở lại" ghi âm trong khi P02 nói "chả bao giờ anh xem lại"; để lại nhiều chỗ trống và ghi chú thừa | Đối chiếu từng quote và chi tiết với transcript rồi sửa lại; ẩn danh người tham gia Interview 4 thành P04; xoá chỗ trống và ghi chú thừa |
 | Claude Code | Nguyễn Xuân Khánh Linh | Sắp xếp repo theo cấu trúc nộp bài, sửa tên nhóm, tách transcript theo từng bản ghi, đối chiếu quote, gom Insight Summary và xếp Reflection theo ba câu hỏi Chặng 4 | Lúc đầu dựng repo cá nhân theo đề cũ; giữ nguyên nhãn "Minh Thu" cho Interview 4 theo notes cũ cho tới khi nhóm chỉ ra | Nhóm đưa đề mới và đính chính Interview 4; repo được chuyển sang cấu trúc repo nhóm; mỗi thành viên đọc lại Reflection của mình |
 
 **Giới hạn:** AI không được dùng để tạo interview data, bịa quote hoặc suy diễn chi tiết người tham gia chưa nói. Nhóm chịu trách nhiệm kiểm tra tính chính xác của transcript, notes, evidence và nội dung nộp.
