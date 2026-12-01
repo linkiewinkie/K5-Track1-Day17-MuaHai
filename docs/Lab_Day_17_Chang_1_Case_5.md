@@ -297,14 +297,14 @@ C và D được giữ lại như các hướng giải thích bổ sung, không 
 
 | Giả thuyết | Evidence ủng hộ | Evidence trái chiều / giới hạn |
 |---|---|---|
-| A. Follow-through | I1 quên khi nhiều việc và không đặt reminder; I2 quên set reminder; I3 quên task và cần người khác nhắc; I4 quên những dự định lưu ở nền tảng không có notification | I4 thường thực hiện được task khi nhớ rõ và có notification; một số task trễ vì ước lượng sai, không phải quên |
+| A. Follow-through | I1 quên khi nhiều việc và không đặt reminder; I2 quên set reminder; I3 quên task và cần người khác nhắc; I4 quên những dự định lưu ở nền tảng không có notification | I4 thường thực hiện được task khi nhớ rõ và có notification; I4 đặt việc quan trọng ở nơi có thông báo nên "cái dự định quan trọng sẽ không sao", việc bị quên là dự định tự học; I1–I3 chưa kể hậu quả cụ thể; một số task trễ vì ước lượng sai, không phải quên |
 | B. Fragmentation | I1 phải tìm ở nhiều nguồn; I2 ghi chú không có hệ thống; I3 dùng Notes và Messenger; I4 dùng Notes, Notepad và mạng xã hội | I3 nói khó khăn chính là quên, không phải tìm; I4 chưa kể một lần cụ thể tìm task mất thời gian |
-| C. Capture friction | I2 kể mất luồng suy nghĩ khi dừng việc A để ghi B | Mới có một người kể rõ; chưa biết mức độ lặp lại |
+| C. Capture friction | I2 kể mất luồng suy nghĩ khi dừng việc A để ghi B | Mới có một người kể rõ, và câu trả lời đến sau câu hỏi gợi ý "bị ngắt mất cái mạch làm việc A"; chưa biết mức độ lặp lại |
 | D. Planning & estimation | I4 kể task phát sinh thêm bước và trễ 2–3 tiếng dù nhớ việc | Mới có một câu chuyện cụ thể; chưa biết có phổ biến hay không |
 
 ## 6.3. Kết luận evidence ở thời điểm hiện tại
 
-- A có dấu hiệu lặp lại rõ nhất trong bốn record, nhưng vẫn cần kiểm tra mức độ thường xuyên và hậu quả.
+- A có dấu hiệu lặp lại rõ nhất trong bốn record (về tình huống), nhưng mức độ pain chưa rõ: P04 cho thấy việc quan trọng đã có cách xử lý, và chưa ai kể hậu quả cụ thể.
 - B tồn tại ở một số người nhưng không phải pain chính của tất cả.
 - C và D là những hướng khám phá có giá trị nhưng evidence còn ít.
 - Không thể kết luận người dùng nói chung có cùng hành vi hoặc mức độ pain từ bốn cuộc phỏng vấn.

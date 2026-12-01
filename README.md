@@ -82,18 +82,22 @@ Bốn cuộc phỏng vấn là evidence ban đầu, chưa đủ để kết lu�
 | Thành viên | Người dùng đã nói hoặc làm gì? (nguyên văn) | Nhóm hiểu điều đó nghĩa là gì? | Với giả thuyết của nhóm |
 |---|---|---|---|
 | Nguyễn Xuân Khánh Linh (P01) | "mình học về xong rồi mình mệt quá thì mình chỉ muốn là ăn xong rồi nghỉ ngơi thì lúc đấy là sẽ stress nhưng mà quên mất là có việc phải làm." · "Không đặt lời nhắc." | Ghi lại rồi nhưng không có gì kéo họ quay lại; quên khi bị cuốn vào việc khác. | Ủng hộ A |
-| Nguyễn Xuân Khánh Linh (P01) | "Giống như là mình sẽ không nhớ là nó ở đâu, mình phải tìm cả ba chỗ." | Lưu ở Notes, Zalo, ghi âm nên mất công khoanh vùng khi tìm. | Ủng hộ B |
-| Nguyễn Xuân Khánh Linh (P02) | "anh cũng hay quên không set Reminder. Thế nên thỉnh thoảng nó bị quên những cái việc cần..." | Có công cụ nhắc nhưng không dùng đều; quên vẫn xảy ra. | Ủng hộ A |
-| Nguyễn Xuân Khánh Linh (P02) | "anh đang làm mà anh phải ghi thêm một cái mới, anh lại quên mất cái cũ." | Ghi việc mới làm đứt mạch việc đang làm. | Ủng hộ C (mới 1 người) |
+| Nguyễn Xuân Khánh Linh (P01) | "Những lúc mà mình không hài lòng là phải tự nhớ là mình có deadline gì đó và mở ra ghi chú để xem lại." | Người dùng tự nói ra (không bị gợi ý nguyên nhân): điểm không hài lòng là phải tự nhớ để quay lại ghi chú. | Ủng hộ A |
+| Nguyễn Xuân Khánh Linh (P01) | "Giống như là mình sẽ không nhớ là nó ở đâu, mình phải tìm cả ba chỗ." | Lưu ở Notes, Zalo, ghi âm nên mất công khoanh vùng khi tìm. *Lưu ý: câu hỏi trước đó đã nêu sẵn khó khăn "tìm lại xem là mình đã note cái đấy ở đâu".* | Ủng hộ B (mức tin cậy thấp hơn) |
+| Nguyễn Xuân Khánh Linh (P02) | "anh cũng hay quên không set Reminder. Thế nên thỉnh thoảng nó bị quên những cái việc cần..." | Có công cụ nhắc nhưng không dùng đều; quên vẫn xảy ra. Người dùng tự nói ra. | Ủng hộ A |
+| Nguyễn Xuân Khánh Linh (P02) | "anh đang làm mà anh phải ghi thêm một cái mới, anh lại quên mất cái cũ." | Ghi việc mới làm đứt mạch việc đang làm. *Lưu ý: trả lời sau câu hỏi gợi ý "Kiểu ví dụ như là nó bị ngắt mất cái mạch làm việc A chẳng hạn?".* | Ủng hộ C (mới 1 người, mức tin cậy thấp) |
 | Đặng Minh Thu (P03) | "Tớ nghĩ là không có việc khó khăn để tìm lại đâu." · "Khó khăn ở cái việc quên luôn thôi." | Tìm lại không phải vấn đề; vấn đề là không nhớ mình từng ghi. | Ủng hộ A, bác bỏ B với người này |
 | Đặng Minh Thu (P03) | "hầu hết là sẽ là nó sẽ nhờ ai đấy để nhắc lại." | Lần thành công chủ yếu nhờ người khác nhắc. | Ủng hộ A |
 | Đặng Minh Thu (P04) | "những bên mà mà kiểu mình mình note ví dụ như trên điện thoại hay gì đó thì phần lớn là mình đều bị quên" · "hầu như là mình sẽ đều dựa vào những cái nơi mà nền tảng có thông báo." | Có thông báo thì làm, không có thì quên. | Ủng hộ A |
+| Đặng Minh Thu (P04) | "những cái dự định mà có thông báo thì mình sẽ không bị miss thì mà cái dự định quan trọng sẽ không sao." | Việc quan trọng được chủ động đặt ở nơi có thông báo nên không bị quên; việc bị quên là dự định ít quan trọng (tự học), hậu quả là "học gấp gáp". | Làm yếu A về mức độ pain |
 | Đặng Minh Thu (P04) | "cái này mình nghĩ là mình chỉ làm trong vòng khoảng ba bốn tiếng ấy, nhưng mà mấy cái công việc khó thì mình lại phải làm trong khoảng nửa ngày gì đấy" | Nhớ việc nhưng vẫn trễ vì ước lượng thiếu. | Ủng hộ D (mới 1 người) |
 
 ### 4.2. Đối chiếu với giả thuyết
 
 - **Lặp lại ở 2 người trở lên:** quên việc đã ghi khi không có gì nhắc (cả 4 người); không tự đặt reminder (P01, P02); dựa vào tín hiệu nhắc từ bên ngoài – thông báo hoặc người khác (P03, P04); lưu ở nhiều nơi (P01, P03, P04).
-- **Có bằng chứng ủng hộ:** A. **Lẫn lộn:** B (P01, P02 ủng hộ; P03 nói ngược lại). **Mới 1 người nhắc:** C (P02), D (P04).
+- **Có bằng chứng ủng hộ:** A, nhưng chỉ ở phần tình huống (quên việc đã ghi khi không có gì nhắc). **Lẫn lộn:** B (P01, P02 ủng hộ; P03 nói ngược lại). **Mới 1 người nhắc:** C (P02), D (P04).
+- **Bằng chứng làm yếu A:** P04 nói việc quan trọng được đặt ở nơi có thông báo nên "sẽ không sao"; việc bị quên là dự định tự học. P01–P03 chưa kể được một hậu quả cụ thể (trễ bao lâu, ảnh hưởng đến ai). Chưa có bằng chứng cho thấy việc quên gây hậu quả đáng kể.
+- **Mức tin cậy của bằng chứng:** câu trả lời của P02 về C và B, và của P01 về B, đến sau câu hỏi đã nêu sẵn khó khăn, nên được tính nhẹ hơn câu người dùng tự nói ra. Bằng chứng cho A ở P01 ("phải tự nhớ… mở ra ghi chú để xem lại") và P02 ("hay quên không set Reminder") là lời người dùng tự đưa ra.
 - **Bất ngờ:** lưu nhiều nơi không đồng nghĩa với khó tìm – P03 và P04 đều lưu nhiều nơi nhưng điểm nghẽn họ kể là quên. Người dùng tự tạo tín hiệu nhắc bằng cách nhờ người khác: P03 gửi tin nhắn cho bạn với nội dung "Gửi hộ, không cần trả lời".
 
 ### 4.3. Insight
@@ -106,16 +110,16 @@ Bốn cuộc phỏng vấn là evidence ban đầu, chưa đủ để kết lu�
 
 | Giả thuyết | Kết quả | Lý do |
 |---|---|---|
-| A. Follow-through (giả thuyết ưu tiên) | **Được ủng hộ** | Cả 4 người kể có lúc quên việc đã ghi khi không có tín hiệu nhắc; chưa đủ để kết luận validated. |
-| B. Retrieval / Fragmentation | **Chưa rõ** | 2 người ủng hộ, 1 người nói ngược lại, 1 người không kể lần nào mất công tìm. |
-| C. Capture friction | **Chưa đủ bằng chứng** | Chỉ P02 kể. |
+| A. Follow-through (giả thuyết ưu tiên) | **Được ủng hộ một phần** | Tình huống được ủng hộ: cả 4 người kể có lúc quên việc đã ghi khi không có tín hiệu nhắc. Mức độ pain chưa rõ: P04 nói việc quan trọng "sẽ không sao", chưa ai kể hậu quả cụ thể. Chưa đủ để kết luận validated. |
+| B. Retrieval / Fragmentation | **Chưa rõ** | 2 người ủng hộ (đều sau câu hỏi đã nêu sẵn khó khăn), 1 người nói ngược lại, 1 người không kể lần nào mất công tìm. |
+| C. Capture friction | **Chưa đủ bằng chứng** | Chỉ P02 kể, và câu trả lời đến sau câu hỏi gợi ý. |
 | D. Planning & Estimation | **Chưa đủ bằng chứng** | Chỉ P04 kể. |
 
 ### 4.5. Ẩn số còn lại
 
 - Người dùng thật sự quên, hay chủ động không ưu tiên việc đó nữa?
 - Thông báo giúp họ làm việc, hay chỉ giúp họ nhìn thấy việc? Có ai bỏ qua hoặc tắt thông báo không?
-- Quên dẫn đến hậu quả lớn đến mức nào, và xảy ra thường xuyên ra sao?
+- Quên dẫn đến hậu quả lớn đến mức nào, và xảy ra thường xuyên ra sao? Việc bị quên có phải chủ yếu là việc ít quan trọng (như P04 kể) không? Lần phỏng vấn sau cần hỏi một lần quên cụ thể và hậu quả của lần đó.
 - C và D có lặp lại ở người khác không?
 - Giới hạn mẫu: tiêu chí tuyển chỉ rõ ở Interview 1; Interview 2–4 chưa kể được một lần cụ thể trong 7 ngày gần đây ghi rồi tìm lại task. Tỷ lệ 60–70% (P01) và 80% (P02) là tự ước lượng, không dùng làm metric.
 - Consent: cả bốn người tham gia đều đồng ý ghi âm, nhưng chỉ bản ghi P04 có lời xin phép; với P01–P03, lời xin phép diễn ra trước khi bật máy.
